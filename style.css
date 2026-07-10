@@ -183,3 +183,67 @@ button{
     }
 
 }
+
+#sponsors{
+    max-width: 1000px;
+    margin: 120px auto;
+    text-align: center;
+}
+
+#sponsors h2{
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+#sponsors p{
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.sponsor-container{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.sponsor-card{
+    width: 230px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 30px 20px;
+    background: #fff;
+    transition: 0.3s;
+}
+
+.sponsor-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.sponsor-card h3{
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #2563eb;
+}
+
+.sponsor-card p{
+    color: #555;
+}
+
+
+/* #footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+    border-radius: 6px;
+    background-color: #0D1B2A;
+    color: grey;
+    padding: 40px;
+    div{
+        display: flex;
+        gap: 16px;
+    }
+} */
