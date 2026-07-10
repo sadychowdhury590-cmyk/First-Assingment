@@ -44,3 +44,83 @@ button{
 
 
 }
+
+#hero-section{
+    background-image: url("./assets/banner.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 500px;
+    width: 100%;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 120px;
+
+    div{
+        color: white;
+        display: flex;
+        flex-direction: column;
+     
+        padding-top: 100px;
+        gap: 6px;
+        text-align: center;
+        h1{
+            font-size: 54px;
+        }
+        p{
+            text-align: center;
+        }
+    }
+
+    button{
+        background-color: #1D4ED8;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 12px 30px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+       
+       
+    }
+
+}
+
+#speakers{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+
+    #first{
+        font-size: 36px;
+    }
+
+    #second{
+        display: grid;
+        grid-template-columns: auto auto;
+        
+        gap: 100px;
+        margin-top: 30px;
+        div{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            p{
+                color: grey;
+            }
+            span{
+                font-size: 14px;
+                color: #2563EB;
+            }
+            h1{
+                font-weight: bold;
+            }
+        }
+    }
+
+}
