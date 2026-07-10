@@ -1,0 +1,46 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    max-width: 1200px;
+    margin: auto;
+
+
+    font-family:Arial, Helvetica, sans-serif;
+    background:#fff;
+
+}
+
+
+#nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 18px;
+    margin-bottom: 20px;
+
+
+ul{
+    display: flex;
+    list-style: none;
+    font-size: 18px;
+    gap: 14px;
+    li{
+        cursor: pointer;
+    }
+    
+}
+
+button{
+    padding: 10px 14px;
+    border-radius: 4px;
+    background-color: #1D4ED8;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+
+}
