@@ -233,7 +233,7 @@ button{
 }
 
 
-/* #footer{
+#footer{
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -246,4 +246,4 @@ button{
         display: flex;
         gap: 16px;
     }
-} */
+}
